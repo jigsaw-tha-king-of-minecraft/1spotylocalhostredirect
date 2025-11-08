@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+  <body>
+    <script>
+      const params = new URLSearchParams(location.search);
+      const code = params.get("code");
+      // Display the code so you can paste it in ReFreezer
+      document.body.innerHTML = code ? code : "No code received.";
+    </script>
+  </body>
+</html>
